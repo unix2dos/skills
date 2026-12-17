@@ -43,7 +43,7 @@ bash ~/workspace/dotfiles/skills-manager/install.sh
 |------|------|----------|----------|
 | 📖 [teach-me](./teach-me/SKILL.md) | 系统化讲解一个新主题，写成可应用的教学文 | 5 步认知爬升、worked example、半练/独挑、自检 | 通用 |
 | 🎓 [learnlm-inspired-tutor](./learnlm-inspired-tutor/SKILL.md) | 模型无关的 LearnLM 启发式导师，交互式辅导 | 学习地图、学习者主动产出、阶段笔记、迁移实操、资料优先 | 通用 |
-| 📖 [book-dissect](./book-dissect/SKILL.md) | 拆书报告，逐段讲透剧情/论点再给价值鉴定 | 80%深度讲解+20%鉴定、叙事/论说双骨架、联网核实、字数下限防简略 | 中文 |
+| 📖 [book-dissect](./book-dissect/SKILL.md) | 拆书报告，按书的真实结构逐段讲透，再判断值不值得读 | 叙事/论说双骨架、来源与置信度分级、只留一个观点、可直接发布的感悟 | 中文 |
 
 ### 🗓️ 低频备用：每日型内容
 
