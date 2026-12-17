@@ -20,7 +20,7 @@ bash ~/workspace/dotfiles/skills-manager/install.sh
 | 名称 | 描述 | 主要特性 | 适用范围 |
 |------|------|----------|----------|
 | 🎯 [confidence-check](./confidence-check/SKILL.md) | 实施前置信度检查，避免无效编码（手动触发） | 重复检测、架构合规、文档验证、根因分析 | 通用 |
-| 🔭 [ask-first](./ask-first/SKILL.md) | 意图对焦器，从模糊输入中挤出显式意图 | 三方向发散、自适应追问、意图回放、参考锚定 | 通用 |
+| 🔭 [ask-first](./ask-first/SKILL.md) | 动手前先判断是否需要澄清：够明确就直接做，不明确只问会改变做法的问题（手动触发） | 先查后问、按可逆性判定、提问带推荐答案、模糊目标探针 | 通用 |
 
 ### ✨ 创作类
 
